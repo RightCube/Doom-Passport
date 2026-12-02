@@ -1,0 +1,133 @@
+:root {
+
+    --bg: #071529;
+
+    --panel: #1b2a44;
+
+    --border: #314766;
+
+    --text: #f2f2f2;
+
+    --text-muted: #a6b7d4;
+
+    --cyan: #29b6f6;
+
+}
+
+* {
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    margin: 0;
+
+    background: var(--bg);
+
+    color: var(--text);
+
+    font-family:
+        Segoe UI,
+        sans-serif;
+
+}
+
+.container {
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 2rem;
+
+}
+
+.hero {
+
+    text-align: center;
+
+    margin-bottom: 3rem;
+
+}
+
+.hero h1 {
+
+    color: var(--cyan);
+
+}
+
+.subtitles-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(320px, 1fr)
+        );
+
+    gap: 1rem;
+
+}
+
+.subtitle-card {
+
+    background: var(--panel);
+
+    border: 1px solid var(--border);
+
+    border-radius: 12px;
+
+    padding: 1rem;
+
+}
+
+.subtitle-title {
+
+    font-size: 1.25rem;
+
+    font-weight: 700;
+
+    margin-bottom: .75rem;
+
+}
+
+.release-year {
+
+    color: var(--cyan);
+
+    margin-bottom: 1rem;
+
+}
+
+.subtitle-description {
+
+    color: var(--text-muted);
+
+    line-height: 1.6;
+
+    min-height: 80px;
+
+}
+
+.download-link {
+
+    display: inline-block;
+
+    margin-top: 1rem;
+
+    color: var(--cyan);
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+}
+
+.download-link:hover {
+
+    text-decoration: underline;
+
+}

@@ -1,0 +1,59 @@
+<svg width="600" height="90" viewBox="0 0 600 90" xmlns="http://www.w3.org/2000/svg">
+
+    <defs>
+
+        <linearGradient id="blueGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+
+            <stop offset="0%" stop-color="#6EE7FF"/>
+
+            <stop offset="100%" stop-color="#38BDF8"/>
+
+        </linearGradient>
+
+    </defs>
+
+    <polyline
+        points="20,20 5,45 20,70"
+        fill="none"
+        stroke="url(#blueGlow)"
+        stroke-width="8"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+    <text
+        x="28"
+        y="68"
+        fill="#FFFFFF"
+        font-size="58"
+        font-family="Consolas, monospace"
+        font-weight="700">K</text>
+
+    <line
+        x1="83"
+        y1="18"
+        x2="70"
+        y2="70"
+        stroke="#FFFFFF"
+        stroke-width="6"/>
+
+    <polyline
+        points="98,20 113,45 98,70"
+        fill="none"
+        stroke="url(#blueGlow)"
+        stroke-width="8"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+    <text
+        x="145"
+        y="62"
+        fill="#FFFFFF"
+        font-size="42"
+        font-family="Segoe UI, sans-serif"
+        font-weight="700">
+
+        KUBAS PROJECTS
+
+    </text>
+
+</svg>
