@@ -1,0 +1,111 @@
+<svg width="1400" height="420" viewBox="0 0 1400 420" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+
+    <linearGradient id="blueGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+
+      <stop offset="0%" stop-color="#6EE7FF"/>
+
+      <stop offset="100%" stop-color="#38BDF8"/>
+
+    </linearGradient>
+
+    <filter id="glow">
+
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+
+      <feMerge>
+
+        <feMergeNode in="blur"/>
+
+        <feMergeNode in="SourceGraphic"/>
+
+      </feMerge>
+
+    </filter>
+
+  </defs>
+
+  <rect width="1400" height="420" fill="transparent"/>
+
+  <g transform="translate(90,70)" filter="url(#glow)">
+
+    <polyline
+      points="70,140 20,190 70,240"
+      fill="none"
+      stroke="url(#blueGlow)"
+      stroke-width="18"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+
+    <text
+      x="95"
+      y="235"
+      fill="#FFFFFF"
+      font-size="140"
+      font-family="Consolas, monospace"
+      font-weight="700">K</text>
+
+    <line
+      x1="220"
+      y1="120"
+      x2="180"
+      y2="260"
+      stroke="#FFFFFF"
+      stroke-width="16"/>
+
+    <polyline
+      points="260,140 310,190 260,240"
+      fill="none"
+      stroke="url(#blueGlow)"
+      stroke-width="18"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+
+  </g>
+
+  <line
+    x1="490"
+    y1="70"
+    x2="490"
+    y2="350"
+    stroke="#38BDF8"
+    stroke-width="2"
+    opacity="0.7"/>
+
+  <text
+    x="560"
+    y="185"
+    fill="#FFFFFF"
+    font-size="92"
+    font-family="Segoe UI, sans-serif"
+    font-weight="700">
+
+    KUBAS
+
+  </text>
+
+  <text
+    x="560"
+    y="260"
+    fill="#EAF6FF"
+    font-size="58"
+    font-family="Consolas, monospace"
+    letter-spacing="10">
+
+    PROJECTS
+
+  </text>
+
+  <text
+    x="560"
+    y="330"
+    fill="#4DB8FF"
+    font-size="38"
+    font-family="Consolas, monospace">
+
+    Lokalizace • Archivace • Komunita
+
+  </text>
+
+</svg>

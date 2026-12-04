@@ -1,39 +1,39 @@
 const subtitles = [
 
     {
-        title: "Babylon 5",
+        title: "Coyote vs. Acme",
 
-        year: "1993",
+        year: "2026",
 
         description:
-            "České titulky pro Blu-ray remaster.",
+            "Coyote.Vs..Acme.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ]",
 
         downloadUrl:
-            "#"
+            "files/Coyote_vs_Acme.zip"
     },
 
     {
-        title: "Space: Above and Beyond",
+        title: "Bareuge salja",
 
-        year: "1995",
+        year: "2007",
 
         description:
-            "České titulky pro DVD verzi.",
+            "	Going By The Book (2007) [1080p] [WEBRip] [5.1] [YTS.MX]",
 
         downloadUrl:
-            "#"
+            "files/Bareuge_salja.zip"
     },
 
     {
-        title: "Crusade",
+        title: "Action Jackson",
 
-        year: "1999",
+        year: "1988",
 
         description:
-            "České titulky pro remasterovanou verzi seriálu.",
+            "Action.Jackson.1988.1080p.BluRay.x264.YIFY",
 
         downloadUrl:
-            "#"
+            "files/Action_Jackson.zip"
     }
 
 ];

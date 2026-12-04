@@ -163,6 +163,16 @@ a:hover{
     color:var(--text);
 }
 
+.nav-logo {
+
+    height: 42px;
+
+    width: auto;
+
+    display: block;
+
+}
+
 .logo:hover{
     color:var(--text);
 }
