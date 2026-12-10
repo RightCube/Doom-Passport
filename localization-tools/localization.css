@@ -74,17 +74,9 @@ body {
 
 .tool-section {
 
-    margin-top: 3rem;
+    max-width: 900px;
 
-    margin-bottom: 3rem;
-
-    background: var(--panel);
-
-    border: 1px solid var(--border);
-
-    border-radius: 12px;
-
-    padding: 1.5rem;
+    margin: 4rem auto 2rem auto;
 
 }
 
@@ -112,11 +104,15 @@ body {
 
     grid-template-columns:
         repeat(
-            auto-fit,
-            minmax(400px, 1fr)
+            2,
+            minmax(300px, 1fr)
         );
 
     gap: 1rem;
+
+    max-width: 900px;
+
+    margin: 0 auto;
 
 }
 
