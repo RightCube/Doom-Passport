@@ -116,6 +116,16 @@ body {
 
 }
 
+@media (max-width: 900px) {
+
+    .tool-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
 .tool-card {
 
     background: var(--panel);
